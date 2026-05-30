@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syeda Rameesa Fatima | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- Animated Background Particles -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SRF<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">Syeda Rameesa<br /><span>Fatima</span></h1>
+            <p class="hero-role">
+                <span class="typed-text"></span><span class="cursor">|</span>
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="orbit-ring ring1"></div>
+            <div class="orbit-ring ring2"></div>
+            <div class="orbit-ring ring3"></div>
+            <div class="avatar-circle">
+                <span>SRF</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <span class="section-tag">// about me</span>
+            <h2>Who Am I?</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>I'm a <strong>BS Mathematics graduate</strong> from the University of Haripur (2024, 70.9%) currently
+                    pursuing an <strong>MS in Mathematics</strong> with specialization in Data Science.</p>
+                <p>I focus on <strong>machine learning models</strong>, statistical analysis, and predictive modeling —
+                    with hands-on experience building AI agents and RAG pipelines.</p>
+                <div class="about-stats">
+                    <div class="stat"><span>2024</span>
+                        <p>BS Graduate</p>
+                    </div>
+                    <div class="stat"><span>3+</span>
+                        <p>Projects</p>
+                    </div>
+                    <div class="stat"><span>MS</span>
+                        <p>Pursuing</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-card">
+                <div class="info-row"><i class="fas fa-map-marker-alt"></i> Wahcantt, Pakistan</div>
+                <div class="info-row"><i class="fas fa-graduation-cap"></i> University of Haripur</div>
+                <div class="info-row"><i class="fas fa-language"></i> Urdu / English</div>
+                <div class="info-row"><i class="fas fa-envelope"></i> fsyeda297@gmail.com</div>
+                <div class="info-row"><i class="fas fa-phone"></i> 03125619014</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <span class="section-tag">// skills</span>
+            <h2>Technical Skills</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card" data-delay="0">
+                <i class="fas fa-brain"></i>
+                <h3>Artificial Intelligence</h3>
+                <p>Building intelligent systems, AI agents & chatbots</p>
+            </div>
+            <div class="skill-card" data-delay="100">
+                <i class="fas fa-chart-bar"></i>
+                <h3>Data Analysis</h3>
+                <p>Statistical analysis, data cleaning & visualization</p>
+            </div>
+            <div class="skill-card" data-delay="200">
+                <i class="fas fa-robot"></i>
+                <h3>Machine Learning</h3>
+                <p>Predictive modeling & ML pipelines</p>
+            </div>
+            <div class="skill-card" data-delay="300">
+                <i class="fas fa-square-root-alt"></i>
+                <h3>Mathematics</h3>
+                <p>Advanced statistics & mathematical modeling</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <span class="section-tag">// projects</span>
+            <h2>My Projects</h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-number">01</div>
+                <h3>AI Chatbot with RAG Pipeline</h3>
+                <p>An intelligent chatbot using Retrieval-Augmented Generation to provide accurate, context-aware
+                    responses from custom knowledge bases.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>RAG</span><span>AI</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-number">02</div>
+                <h3>ML Data Analysis & Prediction Model</h3>
+                <p>End-to-end machine learning pipeline for data analysis, feature engineering, and predictive modeling
+                    with statistical insights.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>ML</span><span>Pandas</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-number">03</div>
+                <h3>AI Agents</h3>
+                <p>Autonomous AI agents capable of reasoning, planning and executing multi-step tasks using modern LLM
+                    frameworks.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>LLM</span><span>Agents</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <span class="section-tag">// contact</span>
+            <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p>I'm open to collaborations, research opportunities, and internships in AI & Data Science.</p>
+                <div class="contact-links">
+                    <a href="mailto:fsyeda297@gmail.com"><i class="fas fa-envelope"></i> fsyeda297@gmail.com</a>
+                    <a href="tel:03125619014"><i class="fas fa-phone"></i> 03125619014</a>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea rows="4" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Designed & Built by <span>Syeda Rameesa Fatima</span> · 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
